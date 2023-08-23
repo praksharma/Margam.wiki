@@ -1,4 +1,5 @@
-- [ ] spaces
+- [x] spaces (multiple spaces support dropped)
+- [ ] points
 - [ ] domains
 - [ ] samplers
 - [ ] conditions
